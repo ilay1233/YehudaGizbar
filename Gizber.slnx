@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Gizber/Gizber.Shared/Gizber.Shared.csproj" />
+  <Project Path="Gizber/Gizber.Web/Gizber.Web.csproj" />
+  <Project Path="Gizber/Gizber/Gizber.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
